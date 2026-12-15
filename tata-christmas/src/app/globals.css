@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bordo: #501612;
+  --color-bordo-hover: #3D100D;
+  --color-bege: #DDC8A9;
+  --color-bege-suave: #EFE4D4;
+  --color-creme: #F7F1E7;
+  --color-texto: #3B1815;
+  --color-texto-suave: #74554C;
+
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-bege-suave);
+  color: var(--color-texto);
+}
